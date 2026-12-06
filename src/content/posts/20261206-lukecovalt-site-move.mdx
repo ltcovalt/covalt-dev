@@ -1,0 +1,62 @@
+---
+title: covalt.dev is now lukecovalt.com
+slug: lukecovalt-site-move
+description:
+    My personal site has migrated to lukecovalt.com. Content will be shifting
+    from strictly development focused content, to other areas of technology that
+    I have interest in.
+date: 2026-12-06
+updated: 2026-12-06
+draft: false
+tags: [blog]
+---
+
+import SliderCadLogo from './component-examples/SliderCadLogo.astro';
+
+## My website has a new home
+
+It's been 6 months since my last post, and there's a good reason for that (more
+on that in a bit), but today's post is going to be very brief: covalt.dev is no
+more - it is now lukecovalt.com. All existing links have been updated and
+redirects have been setup.
+
+## Why the change?
+
+When I originally started this site, my plan was to focus solely on software
+development. Recently, I've been spending a lot of my time on other projects
+that were development adjacent, but didn't feel right to post about here. Things
+like custom mechanical split keyboards, 3D printing, modeling, etc. I still plan
+on writing about development topics when I work on something that interests me,
+but I also hope to share more about the other things that have been keeping me
+busy.
+
+## Status update
+
+Just a brief teaser for now, with more details in the future, but I've been
+spending a lot of my time working in a code based CAD library called
+[build123d](https://github.com/gumyr/build123d). Being able to define models in
+code jives with the way I think and work more than traditional, clunk UI based
+software. It's an amazing library, but there were quite a few friction points I
+encountered when trying to manage multiple models and variants of the same
+model.
+
+## Enter [SliderCAD](https://github.com/slidercad/slidercad).
+
+<SliderCadLogo />
+https://github.com/slidercad/slidercad
+
+SliderCAD is a GUI for working with build123d models along with an open
+[MODEL_CONTRACT](https://github.com/slidercad/slidercad/blob/main/docs/MODEL_CONTRACT.md)
+that allows anyone to create build123d model files that expose their parameters
+to the SliderCAD gui. Create multiple model libraries, import libraries from
+other users, create reusable models and components, and save any number of
+parameter presets for each model. Keep the full power of python in your model
+scripts, with a simple to use GUI for tweaking and saving parameters, and
+hot-reload so you see updates made directly to your files or in SliderCAD in
+realtime. It also ships with skills and documentation so that creating fully
+parametric models can be simple for anyone, even if you don't want to write a
+single line of code.
+
+SliderCAD has just released it's first v0.1.0 alpha, so you should expect bugs
+and breaking changes in the future. Check back here or watch the repo for
+updates.
